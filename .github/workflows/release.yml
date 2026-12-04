@@ -122,7 +122,7 @@ jobs:
           fetch-depth: 0
 
       - name: Download the verified build
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: release-artifact
           path: release-files
