@@ -20,6 +20,8 @@
    the personal writing guides, and their duplicates under
    `docs/source-materials/theory/` are kept, not moved, not relicensed. The
    rights decision is the owner's.
+   Update 2026-12-11: private-class material among these was removed from the
+   public tree and is held outside public git; history was not rewritten.
 3. **Home paths are redacted to repo-relative or portable form.** Provenance
    paths become repo-relative (provenance by hash survives); the stale
    audit-run root paths become repo-relative; the knowledge-graph database

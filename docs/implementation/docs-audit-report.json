@@ -4,18 +4,18 @@
   "verification_status": "unverified",
   "unmatched_implementation_claims": {},
   "rejected_verifications": [],
-  "generated_at": "2026-11-28T11:31:25+00:00",
+  "generated_at": "2026-12-11T14:45:54+00:00",
   "root_path": "docs",
   "snapshot": {
     "snapshot_id": 1,
-    "snapshot_name": "docs-audit",
-    "doc_count": 111,
-    "unique_payload_count": 73,
-    "created_at": "2026-11-28T11:31:24+00:00"
+    "snapshot_name": "ci-docs",
+    "doc_count": 101,
+    "unique_payload_count": 68,
+    "created_at": "2026-12-11T14:45:54+00:00"
   },
   "ingest_verification": {
-    "expected_file_count": 111,
-    "snapshot_doc_count": 111,
+    "expected_file_count": 101,
+    "snapshot_doc_count": 101,
     "all_files_ingested": true
   },
   "files": [
@@ -78,8 +78,8 @@
     {
       "rel_path": "adr/003-privacy-classification.md",
       "canonical_rel_path": "adr/003-privacy-classification.md",
-      "sha256": "aa2c5f88b361d838e636776b5b9c25db40d5e886199e71008a56f425460fb385",
-      "size_bytes": 6515,
+      "sha256": "fea7753eecf18e6ea8490111390d3e96ff11525c650099cc9d349125ed250908",
+      "size_bytes": 6667,
       "extension": ".md",
       "is_duplicate_payload": false
     },
@@ -460,26 +460,10 @@
       "is_duplicate_payload": false
     },
     {
-      "rel_path": "narrative-workbook/Aligning McKee\u2019s Story with McCloud\u2019s Understanding Comics.md",
-      "canonical_rel_path": "narrative-workbook/Aligning McKee\u2019s Story with McCloud\u2019s Understanding Comics.md",
-      "sha256": "3c02e68e6f8b384bc0cf74b7bb8d420e3ed6b118c5060ed32a896bcb0b0538bc",
-      "size_bytes": 10174,
-      "extension": ".md",
-      "is_duplicate_payload": false
-    },
-    {
       "rel_path": "narrative-workbook/Analyzing the Common Threads in Whiplash, Real, and Vagabond.md",
       "canonical_rel_path": "narrative-workbook/Analyzing the Common Threads in Whiplash, Real, and Vagabond.md",
       "sha256": "81fb983f4e12e739646a110de0f6a308111bd606e95b5e27795c5d229d25651d",
       "size_bytes": 14682,
-      "extension": ".md",
-      "is_duplicate_payload": false
-    },
-    {
-      "rel_path": "narrative-workbook/Essential Storytelling Principles for Derek.md",
-      "canonical_rel_path": "narrative-workbook/Essential Storytelling Principles for Derek.md",
-      "sha256": "794a9c38f830ae5dd1c14aaf513c1d09536630a7cdf57fcef5bf77613c0bf7ad",
-      "size_bytes": 4428,
       "extension": ".md",
       "is_duplicate_payload": false
     },
@@ -496,30 +480,6 @@
       "canonical_rel_path": "narrative-workbook/Here are some structured writing exercises and activities that will\u2026.md",
       "sha256": "4f21fee952e081cef69ee3a681e455472303decf85d9063b6dc9c894e90c3b5f",
       "size_bytes": 4343,
-      "extension": ".md",
-      "is_duplicate_payload": false
-    },
-    {
-      "rel_path": "narrative-workbook/I\u2019ve taken all of this into account and structured it into a logical\u2026.md",
-      "canonical_rel_path": "narrative-workbook/I\u2019ve taken all of this into account and structured it into a logical\u2026.md",
-      "sha256": "1f6730e35a9e65b280d058d7914b61254f357e09976801c1f7803541570dcbc2",
-      "size_bytes": 7224,
-      "extension": ".md",
-      "is_duplicate_payload": false
-    },
-    {
-      "rel_path": "narrative-workbook/The Graphic Novel Writing Guide for Derek Inspiration, Structure\u2026.md",
-      "canonical_rel_path": "narrative-workbook/The Graphic Novel Writing Guide for Derek Inspiration, Structure\u2026.md",
-      "sha256": "c9b69984f855a3915b4eed3ddbb46834ee4e9d69e885ed8d14e51c8ee4b4b178",
-      "size_bytes": 22866,
-      "extension": ".md",
-      "is_duplicate_payload": false
-    },
-    {
-      "rel_path": "narrative-workbook/Writing Guide for Derek Structure, Exploration, and Momentum.md",
-      "canonical_rel_path": "narrative-workbook/Writing Guide for Derek Structure, Exploration, and Momentum.md",
-      "sha256": "23d3f0f89fc52ccb0ce8bea9031d01926a845b6a20c04617c0e7e66f5ab7d8f5",
-      "size_bytes": 7055,
       "extension": ".md",
       "is_duplicate_payload": false
     },
@@ -542,8 +502,8 @@
     {
       "rel_path": "privacy-classification.md",
       "canonical_rel_path": "privacy-classification.md",
-      "sha256": "16453991427d7db792ce2881698ef2673a1df8b972f488ea27014442723b3d4d",
-      "size_bytes": 4537,
+      "sha256": "6575607310656730f52a390e94ade505c8b3705c2e566052b0c860cba8493fa3",
+      "size_bytes": 4808,
       "extension": ".md",
       "is_duplicate_payload": false
     },
@@ -574,8 +534,8 @@
     {
       "rel_path": "source-materials/PROVENANCE.yaml",
       "canonical_rel_path": "source-materials/PROVENANCE.yaml",
-      "sha256": "266bb7ac2e39d3b6845800d2496727c44a318d4273e96a5fafcf8b90fbbd2e73",
-      "size_bytes": 14248,
+      "sha256": "7f461b65fc0c9944a1b070bd5cff4e2ac71df2fb960130358d4f7409c6ad07b8",
+      "size_bytes": 12086,
       "extension": ".yaml",
       "is_duplicate_payload": false
     },
@@ -724,14 +684,6 @@
       "is_duplicate_payload": true
     },
     {
-      "rel_path": "source-materials/theory/Aligning McKee\u2019s Story with McCloud\u2019s Understanding Comics.md",
-      "canonical_rel_path": "narrative-workbook/Aligning McKee\u2019s Story with McCloud\u2019s Understanding Comics.md",
-      "sha256": "3c02e68e6f8b384bc0cf74b7bb8d420e3ed6b118c5060ed32a896bcb0b0538bc",
-      "size_bytes": 10174,
-      "extension": ".md",
-      "is_duplicate_payload": true
-    },
-    {
       "rel_path": "source-materials/theory/Analyzing the Common Threads in Whiplash, Real, and Vagabond.md",
       "canonical_rel_path": "narrative-workbook/Analyzing the Common Threads in Whiplash, Real, and Vagabond.md",
       "sha256": "81fb983f4e12e739646a110de0f6a308111bd606e95b5e27795c5d229d25651d",
@@ -744,14 +696,6 @@
       "canonical_rel_path": "Context-capture-and-analysis.md",
       "sha256": "c9396e62d5ee73e624db47a90c4ee3b1f9e208d8b2ab65d26ddc91455b7e54dc",
       "size_bytes": 11079,
-      "extension": ".md",
-      "is_duplicate_payload": true
-    },
-    {
-      "rel_path": "source-materials/theory/Essential Storytelling Principles for Derek.md",
-      "canonical_rel_path": "narrative-workbook/Essential Storytelling Principles for Derek.md",
-      "sha256": "794a9c38f830ae5dd1c14aaf513c1d09536630a7cdf57fcef5bf77613c0bf7ad",
-      "size_bytes": 4428,
       "extension": ".md",
       "is_duplicate_payload": true
     },
@@ -772,34 +716,10 @@
       "is_duplicate_payload": true
     },
     {
-      "rel_path": "source-materials/theory/I\u2019ve taken all of this into account and structured it into a logical\u2026.md",
-      "canonical_rel_path": "narrative-workbook/I\u2019ve taken all of this into account and structured it into a logical\u2026.md",
-      "sha256": "1f6730e35a9e65b280d058d7914b61254f357e09976801c1f7803541570dcbc2",
-      "size_bytes": 7224,
-      "extension": ".md",
-      "is_duplicate_payload": true
-    },
-    {
       "rel_path": "source-materials/theory/OnUpAway-Syllabus.md",
       "canonical_rel_path": "OnUpAway-Syllabus.md.md",
       "sha256": "6b4ff50c331c14c523ccce44b32ba53c130045de7479c88bd3035c7eb7ad949a",
       "size_bytes": 10529,
-      "extension": ".md",
-      "is_duplicate_payload": true
-    },
-    {
-      "rel_path": "source-materials/theory/The Graphic Novel Writing Guide for Derek Inspiration, Structure\u2026.md",
-      "canonical_rel_path": "narrative-workbook/The Graphic Novel Writing Guide for Derek Inspiration, Structure\u2026.md",
-      "sha256": "c9b69984f855a3915b4eed3ddbb46834ee4e9d69e885ed8d14e51c8ee4b4b178",
-      "size_bytes": 22866,
-      "extension": ".md",
-      "is_duplicate_payload": true
-    },
-    {
-      "rel_path": "source-materials/theory/Writing Guide for Derek Structure, Exploration, and Momentum.md",
-      "canonical_rel_path": "narrative-workbook/Writing Guide for Derek Structure, Exploration, and Momentum.md",
-      "sha256": "23d3f0f89fc52ccb0ce8bea9031d01926a845b6a20c04617c0e7e66f5ab7d8f5",
-      "size_bytes": 7055,
       "extension": ".md",
       "is_duplicate_payload": true
     },
@@ -909,9 +829,9 @@
     }
   ],
   "suggestions": {
-    "count": 389,
+    "count": 385,
     "implemented_count": 0,
-    "planned_count": 389,
+    "planned_count": 385,
     "items": [
       {
         "id": "feat-efa712f05280",
@@ -2435,7 +2355,7 @@
         "source_refs": [
           {
             "rel_path": "adr/003-privacy-classification.md",
-            "line": 28
+            "line": 30
           }
         ]
       },
@@ -3710,22 +3630,6 @@
         ]
       },
       {
-        "id": "feat-2cafe6307c53",
-        "normalized_text": "develop the underground iceberg worldbuilding research character backstory so that your story feels rich and lived in",
-        "text": "Develop the underground iceberg\u2014worldbuilding, research, character backstory\u2014so that your story feels rich and lived-in",
-        "status": "planned",
-        "implementation_tags": [],
-        "implementation_claims": [],
-        "verification_status": "unverified",
-        "planned_milestone": "ui-xr-accessibility",
-        "source_refs": [
-          {
-            "rel_path": "narrative-workbook/The Graphic Novel Writing Guide for Derek Inspiration, Structure\u2026.md",
-            "line": 214
-          }
-        ]
-      },
-      {
         "id": "feat-ae9240b6200b",
         "normalized_text": "diagram perceptions",
         "text": "diagram perceptions",
@@ -4142,22 +4046,6 @@
         ]
       },
       {
-        "id": "feat-ae14eebbabce",
-        "normalized_text": "expand one section into a full scene",
-        "text": "Expand one section into a full scene",
-        "status": "planned",
-        "implementation_tags": [],
-        "implementation_claims": [],
-        "verification_status": "unverified",
-        "planned_milestone": "general-backlog",
-        "source_refs": [
-          {
-            "rel_path": "narrative-workbook/Writing Guide for Derek Structure, Exploration, and Momentum.md",
-            "line": 117
-          }
-        ]
-      },
-      {
         "id": "feat-0b61ab97335d",
         "normalized_text": "expand project templates",
         "text": "expand project templates",
@@ -4252,22 +4140,6 @@
           {
             "rel_path": "narrative-workbook/Here are some structured writing exercises and activities that will\u2026.md",
             "line": 76
-          }
-        ]
-      },
-      {
-        "id": "feat-615176fec87e",
-        "normalized_text": "expand those ideas into structured outlines using three act hero s journey or kish tenketsu",
-        "text": "Expand those ideas into structured outlines using Three-Act, Hero\u2019s Journey, or Kish\u014dtenketsu",
-        "status": "planned",
-        "implementation_tags": [],
-        "implementation_claims": [],
-        "verification_status": "unverified",
-        "planned_milestone": "general-backlog",
-        "source_refs": [
-          {
-            "rel_path": "narrative-workbook/The Graphic Novel Writing Guide for Derek Inspiration, Structure\u2026.md",
-            "line": 213
           }
         ]
       },
@@ -6958,22 +6830,6 @@
         ]
       },
       {
-        "id": "feat-9a94c3c1fedf",
-        "normalized_text": "set a timer for 10 minutes",
-        "text": "Set a timer for 10 minutes",
-        "status": "planned",
-        "implementation_tags": [],
-        "implementation_claims": [],
-        "verification_status": "unverified",
-        "planned_milestone": "general-backlog",
-        "source_refs": [
-          {
-            "rel_path": "narrative-workbook/Writing Guide for Derek Structure, Exploration, and Momentum.md",
-            "line": 14
-          }
-        ]
-      },
-      {
         "id": "feat-f8e1625e8f5d",
         "normalized_text": "set a timer for 10 minutes and write nonstop without deleting anything",
         "text": "Set a timer for 10 minutes and write nonstop without deleting anything",
@@ -7434,11 +7290,11 @@
       },
       {
         "milestone_id": "ui-xr-accessibility",
-        "planned_count": 91,
+        "planned_count": 90,
         "implemented_count": 0,
-        "total_count": 91,
+        "total_count": 90,
         "impact_weight": 3,
-        "impact_score": 273,
+        "impact_score": 270,
         "completion_pct": null,
         "objective": "Strengthen multi-modal UX quality, accessibility, and rendering performance coverage."
       },
@@ -7454,11 +7310,11 @@
       },
       {
         "milestone_id": "general-backlog",
-        "planned_count": 162,
+        "planned_count": 159,
         "implemented_count": 0,
-        "total_count": 162,
+        "total_count": 159,
         "impact_weight": 1,
-        "impact_score": 162,
+        "impact_score": 159,
         "completion_pct": null,
         "objective": "Triage and route uncategorized actionables into concrete implementation milestones."
       },

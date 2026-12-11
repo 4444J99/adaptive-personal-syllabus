@@ -2,7 +2,7 @@ schema_version: '1.0'
 repo: adaptive-personal-syllabus
 org: organvm-vi-koinonia
 generated: '2026-02-13T03:33:58.759117+00:00'
-total_materials: 39
+total_materials: 34
 materials:
 - filename: Context-capture-and-analysis.md
   source_path: Context-capture-and-analysis.md
@@ -20,57 +20,12 @@ materials:
   classification_rule: direct_repo_match
   confidence: 1.0
   target_subdir: docs/source-materials/theory/
-- filename: I’ve taken all of this into account and structured it into a logical….md
-  source_path: narrative-workbook/I’ve
-    taken all of this into account and structured it into a logical….md
-  sha256: 1f6730e35a9e65b280d058d7914b61254f357e09976801c1f7803541570dcbc2
-  size_bytes: 7224
-  last_modified: '2026-02-01T10:52:27.075743+00:00'
-  classification_rule: direct_repo_match
-  confidence: 1.0
-  target_subdir: docs/source-materials/theory/
-- filename: Writing Guide for Derek Structure, Exploration, and Momentum.md
-  source_path: narrative-workbook/Writing
-    Guide for Derek Structure, Exploration, and Momentum.md
-  sha256: 23d3f0f89fc52ccb0ce8bea9031d01926a845b6a20c04617c0e7e66f5ab7d8f5
-  size_bytes: 7055
-  last_modified: '2026-02-01T10:52:27.076639+00:00'
-  classification_rule: direct_repo_match
-  confidence: 1.0
-  target_subdir: docs/source-materials/theory/
-- filename: Aligning McKee’s Story with McCloud’s Understanding Comics.md
-  source_path: narrative-workbook/Aligning
-    McKee’s Story with McCloud’s Understanding Comics.md
-  sha256: 3c02e68e6f8b384bc0cf74b7bb8d420e3ed6b118c5060ed32a896bcb0b0538bc
-  size_bytes: 10174
-  last_modified: '2026-02-01T10:52:27.071257+00:00'
-  classification_rule: direct_repo_match
-  confidence: 1.0
-  target_subdir: docs/source-materials/theory/
-- filename: Essential Storytelling Principles for Derek.md
-  source_path: narrative-workbook/Essential
-    Storytelling Principles for Derek.md
-  sha256: 794a9c38f830ae5dd1c14aaf513c1d09536630a7cdf57fcef5bf77613c0bf7ad
-  size_bytes: 4428
-  last_modified: '2026-02-01T10:52:27.077494+00:00'
-  classification_rule: direct_repo_match
-  confidence: 1.0
-  target_subdir: docs/source-materials/theory/
 - filename: Analyzing the Common Threads in Whiplash, Real, and Vagabond.md
   source_path: narrative-workbook/Analyzing
     the Common Threads in Whiplash, Real, and Vagabond.md
   sha256: 81fb983f4e12e739646a110de0f6a308111bd606e95b5e27795c5d229d25651d
   size_bytes: 14682
   last_modified: '2026-02-01T10:52:27.073245+00:00'
-  classification_rule: direct_repo_match
-  confidence: 1.0
-  target_subdir: docs/source-materials/theory/
-- filename: The Graphic Novel Writing Guide for Derek Inspiration, Structure….md
-  source_path: narrative-workbook/The
-    Graphic Novel Writing Guide for Derek Inspiration, Structure….md
-  sha256: c9b69984f855a3915b4eed3ddbb46834ee4e9d69e885ed8d14e51c8ee4b4b178
-  size_bytes: 22866
-  last_modified: '2026-02-01T10:52:27.074877+00:00'
   classification_rule: direct_repo_match
   confidence: 1.0
   target_subdir: docs/source-materials/theory/

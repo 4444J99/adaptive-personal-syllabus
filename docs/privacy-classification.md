@@ -40,6 +40,10 @@ privacy-classification guard workflow on every PR head.
   (`docs/source-materials/theory/`) stay `review`: kept, not moved, not
   relicensed. The rights decision on model outputs and personal guides is
   the owner's, and this PR does not take it.
+- Update 2026-12-11: private-class material was removed from the public tree
+  (five documents and their five duplicates under
+  `docs/source-materials/theory/`) and is held outside public git. The rest of
+  the two directories stays `review`. History was not rewritten.
 - The two preservation branches (`capture/main-heal-2026-07-02T13-14-42Z`,
   `wip/preserve-2026-05-31-adaptive-personal-syllabus`) are classified
   `review`: each unique hunk is classified before any extraction; nothing is
