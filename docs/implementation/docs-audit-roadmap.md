@@ -2,26 +2,26 @@
 # Docs Audit Report
 Discovery only: implementation is unverified; zero verified items is not zero progress.
 
-- Generated at: `2026-11-28T11:31:25+00:00`
+- Generated at: `2026-12-11T14:45:54+00:00`
 - Root: `docs`
-- Snapshot: `docs-audit` (id=1)
-- Files discovered: `111`
-- Files ingested: `111`
+- Snapshot: `ci-docs` (id=1)
+- Files discovered: `101`
+- Files ingested: `101`
 - Ingest complete: `True`
 
 ## Suggestions Summary
 
-- Total suggestions: `389`
+- Total suggestions: `385`
 - Implemented: `0`
-- Planned: `389`
+- Planned: `385`
 - Recommended start milestone: `integration-observability-ci`
 
 ## Milestone Ranking
 
 - `integration-observability-ci` impact=440 (planned=44, implemented=0, completion=unverified)
-- `ui-xr-accessibility` impact=273 (planned=91, implemented=0, completion=unverified)
+- `ui-xr-accessibility` impact=270 (planned=90, implemented=0, completion=unverified)
 - `pedagogy-scaffolding` impact=204 (planned=51, implemented=0, completion=unverified)
-- `general-backlog` impact=162 (planned=162, implemented=0, completion=unverified)
+- `general-backlog` impact=159 (planned=159, implemented=0, completion=unverified)
 - `systems-kernel-runtime` impact=84 (planned=21, implemented=0, completion=unverified)
 - `dsl-neural-symbolic-verification` impact=36 (planned=12, implemented=0, completion=unverified)
 - `wings-community-governance` impact=16 (planned=8, implemented=0, completion=unverified)
@@ -117,13 +117,11 @@ Discovery only: implementation is unverified; zero verified items is not zero pr
 - `feat-b53257237cb9` Expand benefits (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:217)
 - `feat-581763bf1bf3` Expand it into a three-sentence version (beginning, middle, end) (narrative-workbook/Here are some structured writing exercises and activities that will….md:39)
 - `feat-d6b11a668054` Expand on Git branching models tailored to AI prompts (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:280)
-- `feat-ae14eebbabce` Expand one section into a full scene (narrative-workbook/Writing Guide for Derek Structure, Exploration, and Momentum.md:117)
 - `feat-0b61ab97335d` expand project templates (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:431)
 - `feat-e7cc9cddfc61` Expand sections (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:190)
 - `feat-3c779ae6da0e` Expand structures (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:239)
 - `feat-f1595b176953` Expand the most interesting one into a 500-word draft (narrative-workbook/Here are some structured writing exercises and activities that will….md:19)
 - `feat-d8c8b907d5d6` Expand this into a 300-word scene (narrative-workbook/Here are some structured writing exercises and activities that will….md:76)
-- `feat-615176fec87e` Expand those ideas into structured outlines using Three-Act, Hero’s Journey, or Kishōtenketsu (narrative-workbook/The Graphic Novel Writing Guide for Derek Inspiration, Structure….md:213)
 - `feat-715fdd4d0def` Expand your story’s structure based on one of the story types above (narrative-workbook/Analyzing the Common Threads in Whiplash, Real, and Vagabond.md:239)
 - `feat-bb6499b2abb8` explain choices with pros/cons lists (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:334)
 - `feat-66af03a45130` explain designs (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:397)
@@ -199,7 +197,6 @@ Discovery only: implementation is unverified; zero verified items is not zero pr
 - `feat-358ae0bed3cb` Reference seL4 (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:224)
 - `feat-603b811f7345` Reference sources (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:217)
 - `feat-c726fba2d846` resource outlines (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:422)
-- `feat-9a94c3c1fedf` Set a timer for 10 minutes (narrative-workbook/Writing Guide for Derek Structure, Exploration, and Momentum.md:14)
 - `feat-f8e1625e8f5d` Set a timer for 10 minutes and write nonstop without deleting anything (narrative-workbook/Here are some structured writing exercises and activities that will….md:26)
 - `feat-74b658a2e3a4` Set a word count goal, not a quality goal (e.g., “Write 500 words, no matter what”) (narrative-workbook/Got it. Here’s a full breakdown of writing structures, along with….md:32)
 - `feat-d1986c601811` Simplify with visuals (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:376)
@@ -344,7 +341,7 @@ Discovery only: implementation is unverified; zero verified items is not zero pr
 - `feat-3c73b29268de` Benchmark monorepo (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:224)
 - `feat-1502116e88fb` Break the story into key beats (e.g., major events, turning points, character shifts) (narrative-workbook/Got it. Here’s a full breakdown of writing structures, along with….md:11)
 - `feat-493ffc1cbf4f` Build ChainBlockARK as actual RE:GE engine, not logging tool (aiChatsThread/2-onupaway-os-syllabuscritique-claude.md:886)
-- `feat-5cb41775ba5d` Build outputs are untracked and ignored. The `egg-info` tree is (adr/003-privacy-classification.md:28)
+- `feat-5cb41775ba5d` Build outputs are untracked and ignored. The `egg-info` tree is (adr/003-privacy-classification.md:30)
 - `feat-647ec3e1c785` Create a dependency graph showing how ChainBlockARK artifacts support subsequent modules (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:267)
 - `feat-44683c640468` Create a Genealogy Engine in anthologymanager/scripts/genealogy.py to map artifact lineages, using JSON schemas (e.g., genealogy-schema.json) for traceability (aiChatsThread/8-grokRespondsAndResponds.md:25)
 - `feat-fa84a8219965` Create dissemination plan for research contributions in systems, education, and AR/VR conferences (aiChatsThread/2-onupaway-os-syllabuscritique-claude.md:684)
@@ -367,7 +364,6 @@ Discovery only: implementation is unverified; zero verified items is not zero pr
 - `feat-15b5060c062e` Develop character node AI agents in src/character-nodes/ with REST APIs (e.g., /api/forrest/analyze) for real-time feedback, logged in anthologymanager/logs/ (aiChatsThread/8-grokRespondsAndResponds.md:46)
 - `feat-ba12c58692f6` Develop conflict resolution guidelines in the SOP (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:35)
 - `feat-077e176fc870` Develop templates in docs/_templates/performance-script.md for structuring streaming sessions as ritualized scholarship (aiChatsThread/8-grokRespondsAndResponds.md:36)
-- `feat-2cafe6307c53` Develop the underground iceberg—worldbuilding, research, character backstory—so that your story feels rich and lived-in (narrative-workbook/The Graphic Novel Writing Guide for Derek Inspiration, Structure….md:214)
 - `feat-cd6c70395537` Enhance GC simulator with mark-sweep variants (aiChatsThread/01-onupaway-os-syllabuscritique-grok.md:301)
 - `feat-b8f21af82747` Ensure AR/VR prototypes are platform‑agnostic, with performance benchmarks and hardware notes (aiChatsThread/thread-compilation-report.md:37)
 - `feat-aac8bfaaf5bf` Ensure each module has a clear path for iterative refinement, including version control hooks and formal verification for critical components (aiChatsThread/thread-compilation-report.md:61)
